@@ -1,0 +1,16 @@
+services:
+  gardening-backend:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+    ports:
+      - "8080:8080"
+    environment:
+      - PORT=8080
+      - DATABASE_PATH=/var/lib/gardening/data/gardening.sqlite
+      - MIGRATIONS_DIR=/app/migrations
+    volumes:
+      - gardening_data:/var/lib/gardening/data
+
+volumes:
+  gardening_data:

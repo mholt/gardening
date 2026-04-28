@@ -1,0 +1,17 @@
+# macOS/Linux noise
+.DS_Store
+
+# Go build artifacts
+backend/server
+backend/data/
+
+# Flutter/Dart artifacts
+app-client/.dart_tool/
+app-client/build/
+app-client/.packages
+app-client/.flutter-plugins
+app-client/.flutter-plugins-dependencies
+
+# IDE
+.vscode/
+.idea/

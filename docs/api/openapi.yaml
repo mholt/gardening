@@ -1,0 +1,175 @@
+openapi: 3.0.3
+info:
+  title: Gardening Tracker API
+  version: 0.1.0
+servers:
+  - url: http://localhost:8080
+paths:
+  /:
+    get:
+      summary: Minimal MVP web UI
+      responses:
+        '200':
+          description: HTML page
+  /healthz:
+    get:
+      summary: Health check
+      responses:
+        '200':
+          description: OK
+  /api/v1/auth/register:
+    post:
+      summary: Register account and create session
+      requestBody:
+        required: true
+      responses:
+        '201':
+          description: Created
+  /api/v1/auth/login:
+    post:
+      summary: Login and create session
+      requestBody:
+        required: true
+      responses:
+        '200':
+          description: Logged in
+  /api/v1/auth/me:
+    get:
+      summary: Current authenticated user
+      responses:
+        '200':
+          description: Authenticated user
+        '401':
+          description: Unauthorized
+  /api/v1/auth/logout:
+    post:
+      summary: Logout current session
+      responses:
+        '200':
+          description: Logged out
+        '401':
+          description: Unauthorized
+  /api/v1/areas:
+    get:
+      summary: List areas
+      responses:
+        '200':
+          description: Area list
+    post:
+      summary: Create area
+      requestBody:
+        required: true
+      responses:
+        '201':
+          description: Created
+  /api/v1/areas/{id}:
+    patch:
+      summary: Update area
+      description: Requires optimistic concurrency with the current `version` value from the latest read.
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+      requestBody:
+        required: true
+      responses:
+        '200':
+          description: Updated
+        '409':
+          description: Version conflict
+    delete:
+      summary: Soft-delete area
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+      responses:
+        '200':
+          description: Deleted
+  /api/v1/activity-events:
+    get:
+      summary: List activity events
+      parameters:
+        - in: query
+          name: areaId
+          schema:
+            type: string
+      responses:
+        '200':
+          description: Event list
+    post:
+      summary: Create activity event
+      requestBody:
+        required: true
+      responses:
+        '201':
+          description: Created
+  /api/v1/irrigation-zones:
+    get:
+      summary: List irrigation zones
+      responses:
+        '200':
+          description: Irrigation zone list
+    post:
+      summary: Create irrigation zone
+      requestBody:
+        required: true
+      responses:
+        '201':
+          description: Created
+  /api/v1/irrigation-zones/{id}:
+    patch:
+      summary: Update irrigation zone
+      description: Requires optimistic concurrency with the current `version` value from the latest read.
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+      requestBody:
+        required: true
+      responses:
+        '200':
+          description: Updated
+        '409':
+          description: Version conflict
+  /api/v1/harvests:
+    get:
+      summary: List harvest entries
+      parameters:
+        - in: query
+          name: areaId
+          schema:
+            type: string
+      responses:
+        '200':
+          description: Harvest list
+    post:
+      summary: Create harvest entry
+      requestBody:
+        required: true
+      responses:
+        '201':
+          description: Created
+  /api/v1/harvests/{id}:
+    patch:
+      summary: Update harvest entry
+      description: Requires optimistic concurrency with the current `version` value from the latest read.
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+      requestBody:
+        required: true
+      responses:
+        '200':
+          description: Updated
+        '409':
+          description: Version conflict

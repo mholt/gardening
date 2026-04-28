@@ -1,0 +1,703 @@
+Resolving dependencies...
+Downloading packages...
+  _fe_analyzer_shared 93.0.0 (100.0.0 available)
+  analyzer 10.0.1 (13.0.0 available)
+  build 4.0.5 (4.0.6 available)
+  cli_util 0.4.2 (0.5.0 available)
+  dart_style 3.1.7 (3.1.8 available)
+  latlong2 0.9.1 (0.10.1 available)
+  matcher 0.12.18 (0.12.19 available)
+  meta 1.17.0 (1.18.2 available)
+  mgrs_dart 2.0.0 (3.0.0 available)
+  native_toolchain_c 0.17.6 (0.18.0 available)
+  package_info_plus 9.0.1 (10.1.0 available)
+  package_info_plus_platform_interface 3.2.1 (4.1.0 available)
+  proj4dart 2.1.0 (3.0.0 available)
+  test 1.29.0 (1.31.0 available)
+  test_api 0.7.9 (0.7.11 available)
+  test_core 0.6.15 (0.6.17 available)
+  unicode 0.3.1 (1.1.9 available)
+  vector_math 2.2.0 (2.3.0 available)
+  win32 5.15.0 (6.1.0 available)
+  xml 6.6.1 (7.0.1 available)
+Got dependencies!
+20 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+Analyzing app-client...                                         
+
+  error • The name 'LayoutScreen' isn't a class • lib/core/app_router.dart:17:44 • creation_with_non_type
+warning • The declaration '_ToolButton' isn't referenced • lib/features/layout/layout_screen.dart:100:7 • unused_element
+  error • Classes can't be declared inside other classes • lib/features/layout/layout_screen.dart:165:3 • class_in_class
+  error • Expected a class member • lib/features/layout/layout_screen.dart:165:21 • expected_class_member
+   info • Missing type annotation • lib/features/layout/layout_screen.dart:165:29 • strict_top_level_inference
+   info • The variable name 'StatelessWidget' isn't a lowerCamelCase identifier • lib/features/layout/layout_screen.dart:165:29 • non_constant_identifier_names
+  error • Methods must have an explicit list of parameters • lib/features/layout/layout_screen.dart:165:29 • missing_method_parameters
+  error • The named parameter 'icon' is required, but there's no corresponding argument • lib/features/layout/layout_screen.dart:166:11 • missing_required_argument
+  error • The named parameter 'label' is required, but there's no corresponding argument • lib/features/layout/layout_screen.dart:166:11 • missing_required_argument
+  error • The named parameter 'onTap' is required, but there's no corresponding argument • lib/features/layout/layout_screen.dart:166:11 • missing_required_argument
+  error • The named parameter 'selected' is required, but there's no corresponding argument • lib/features/layout/layout_screen.dart:166:11 • missing_required_argument
+  error • The named parameter 'tooltip' is required, but there's no corresponding argument • lib/features/layout/layout_screen.dart:166:11 • missing_required_argument
+  error • Too many positional arguments: 0 expected, but 1 found • lib/features/layout/layout_screen.dart:166:23 • extra_positional_arguments_could_be_named
+   info • 'required' is deprecated and shouldn't be used. In Dart 2.12 and later, use the built-in `required` keyword to mark a named parameter as required • lib/features/layout/layout_screen.dart:167:7 • deprecated_member_use
+  error • Expected to find ',' • lib/features/layout/layout_screen.dart:167:16 • expected_token
+  error • Invalid constant value • lib/features/layout/layout_screen.dart:167:16 • invalid_constant
+   info • 'required' is deprecated and shouldn't be used. In Dart 2.12 and later, use the built-in `required` keyword to mark a named parameter as required • lib/features/layout/layout_screen.dart:168:7 • deprecated_member_use
+  error • Expected to find ',' • lib/features/layout/layout_screen.dart:168:16 • expected_token
+   info • 'required' is deprecated and shouldn't be used. In Dart 2.12 and later, use the built-in `required` keyword to mark a named parameter as required • lib/features/layout/layout_screen.dart:169:7 • deprecated_member_use
+  error • Expected to find ',' • lib/features/layout/layout_screen.dart:169:16 • expected_token
+   info • 'required' is deprecated and shouldn't be used. In Dart 2.12 and later, use the built-in `required` keyword to mark a named parameter as required • lib/features/layout/layout_screen.dart:170:7 • deprecated_member_use
+  error • Expected to find ',' • lib/features/layout/layout_screen.dart:170:16 • expected_token
+   info • 'required' is deprecated and shouldn't be used. In Dart 2.12 and later, use the built-in `required` keyword to mark a named parameter as required • lib/features/layout/layout_screen.dart:171:7 • deprecated_member_use
+  error • Expected to find ',' • lib/features/layout/layout_screen.dart:171:16 • expected_token
+  error • 'compact' can't be used as a setter because it's final • lib/features/layout/layout_screen.dart:172:12 • assignment_to_final
+warning • The declaration 'build' isn't referenced • lib/features/layout/layout_screen.dart:183:12 • unused_element
+  error • The final variable 'selected' can't be read because it's potentially unassigned at this point • lib/features/layout/layout_screen.dart:184:26 • read_potentially_unassigned_final
+  error • The final variable 'tooltip' can't be read because it's potentially unassigned at this point • lib/features/layout/layout_screen.dart:187:18 • read_potentially_unassigned_final
+  error • The final variable 'onTap' can't be read because it's potentially unassigned at this point • lib/features/layout/layout_screen.dart:190:18 • read_potentially_unassigned_final
+  error • The final variable 'compact' can't be read because it's potentially unassigned at this point • lib/features/layout/layout_screen.dart:194:20 • read_potentially_unassigned_final
+  error • The final variable 'compact' can't be read because it's potentially unassigned at this point • lib/features/layout/layout_screen.dart:196:27 • read_potentially_unassigned_final
+  error • The final variable 'compact' can't be read because it's potentially unassigned at this point • lib/features/layout/layout_screen.dart:197:25 • read_potentially_unassigned_final
+  error • The final variable 'selected' can't be read because it's potentially unassigned at this point • lib/features/layout/layout_screen.dart:200:22 • read_potentially_unassigned_final
+  error • The final variable 'selected' can't be read because it's potentially unassigned at this point • lib/features/layout/layout_screen.dart:203:24 • read_potentially_unassigned_final
+  error • The final variable 'compact' can't be read because it's potentially unassigned at this point • lib/features/layout/layout_screen.dart:206:20 • read_potentially_unassigned_final
+  error • The final variable 'icon' can't be read because it's potentially unassigned at this point • lib/features/layout/layout_screen.dart:207:24 • read_potentially_unassigned_final
+  error • The final variable 'icon' can't be read because it's potentially unassigned at this point • lib/features/layout/layout_screen.dart:211:28 • read_potentially_unassigned_final
+  error • The final variable 'label' can't be read because it's potentially unassigned at this point • lib/features/layout/layout_screen.dart:214:25 • read_potentially_unassigned_final
+  error • Classes can't be declared inside other classes • lib/features/layout/layout_screen.dart:231:3 • class_in_class
+  error • Expected a class member • lib/features/layout/layout_screen.dart:231:22 • expected_class_member
+   info • Missing type annotation • lib/features/layout/layout_screen.dart:231:30 • strict_top_level_inference
+   info • The variable name 'ConsumerStatefulWidget' isn't a lowerCamelCase identifier • lib/features/layout/layout_screen.dart:231:30 • non_constant_identifier_names
+  error • Methods must have an explicit list of parameters • lib/features/layout/layout_screen.dart:231:30 • missing_method_parameters
+  error • The name 'LayoutScreen' isn't a class • lib/features/layout/layout_screen.dart:232:9 • creation_with_non_type
+  error • ConsumerState isn't a type • lib/features/layout/layout_screen.dart:235:3 • not_a_type
+  error • The name 'LayoutScreen' isn't a type, so it can't be used as a type argument • lib/features/layout/layout_screen.dart:235:17 • non_type_as_type_argument
+warning • The declaration 'createState' isn't referenced • lib/features/layout/layout_screen.dart:235:31 • unused_element
+  error • The method '_LayoutScreenState' isn't defined for the type '_ToolButton' • lib/features/layout/layout_screen.dart:235:48 • undefined_method
+  error • Classes can't be declared inside other classes • lib/features/layout/layout_screen.dart:238:1 • class_in_class
+  error • Expected a class member • lib/features/layout/layout_screen.dart:238:26 • expected_class_member
+   info • Missing type annotation • lib/features/layout/layout_screen.dart:238:34 • strict_top_level_inference
+   info • The variable name 'ConsumerState' isn't a lowerCamelCase identifier • lib/features/layout/layout_screen.dart:238:34 • non_constant_identifier_names
+  error • Methods must have an explicit list of parameters • lib/features/layout/layout_screen.dart:238:34 • missing_method_parameters
+  error • Can't have modifier 'static' here • lib/features/layout/layout_screen.dart:239:3 • extraneous_modifier
+   info • The local variable '_defaultCenter' starts with an underscore • lib/features/layout/layout_screen.dart:239:16 • no_leading_underscores_for_local_identifiers
+  error • Can't have modifier 'static' here • lib/features/layout/layout_screen.dart:240:3 • extraneous_modifier
+   info • The local variable '_vertexHitRadius' starts with an underscore • lib/features/layout/layout_screen.dart:240:16 • no_leading_underscores_for_local_identifiers
+  error • Can't have modifier 'static' here • lib/features/layout/layout_screen.dart:241:3 • extraneous_modifier
+   info • The local variable '_featureHitRadius' starts with an underscore • lib/features/layout/layout_screen.dart:241:16 • no_leading_underscores_for_local_identifiers
+  error • Can't have modifier 'static' here • lib/features/layout/layout_screen.dart:242:3 • extraneous_modifier
+   info • The local variable '_dragThreshold' starts with an underscore • lib/features/layout/layout_screen.dart:242:16 • no_leading_underscores_for_local_identifiers
+  error • Can't have modifier 'static' here • lib/features/layout/layout_screen.dart:243:3 • extraneous_modifier
+   info • The local variable '_doubleTapWindow' starts with an underscore • lib/features/layout/layout_screen.dart:243:16 • no_leading_underscores_for_local_identifiers
+  error • Can't have modifier 'static' here • lib/features/layout/layout_screen.dart:244:3 • extraneous_modifier
+   info • The local variable '_doubleTapDistance' starts with an underscore • lib/features/layout/layout_screen.dart:244:16 • no_leading_underscores_for_local_identifiers
+  error • Can't have modifier 'static' here • lib/features/layout/layout_screen.dart:245:3 • extraneous_modifier
+   info • The local variable '_angleSnapStep' starts with an underscore • lib/features/layout/layout_screen.dart:245:16 • no_leading_underscores_for_local_identifiers
+  error • Can't have modifier 'static' here • lib/features/layout/layout_screen.dart:246:3 • extraneous_modifier
+   info • The local variable '_vertexSnapRadius' starts with an underscore • lib/features/layout/layout_screen.dart:246:16 • no_leading_underscores_for_local_identifiers
+  error • Can't have modifier 'static' here • lib/features/layout/layout_screen.dart:247:3 • extraneous_modifier
+   info • The local variable '_segmentLabelMinPixels' starts with an underscore • lib/features/layout/layout_screen.dart:247:16 • no_leading_underscores_for_local_identifiers
+  error • Can't have modifier 'static' here • lib/features/layout/layout_screen.dart:248:3 • extraneous_modifier
+   info • The local variable '_areaLabelMinBoundsWidth' starts with an underscore • lib/features/layout/layout_screen.dart:248:16 • no_leading_underscores_for_local_identifiers
+  error • Can't have modifier 'static' here • lib/features/layout/layout_screen.dart:249:3 • extraneous_modifier
+   info • The local variable '_areaLabelMinBoundsHeight' starts with an underscore • lib/features/layout/layout_screen.dart:249:16 • no_leading_underscores_for_local_identifiers
+  error • Can't have modifier 'static' here • lib/features/layout/layout_screen.dart:250:3 • extraneous_modifier
+   info • The local variable '_areaLabelMinBoundsArea' starts with an underscore • lib/features/layout/layout_screen.dart:250:16 • no_leading_underscores_for_local_identifiers
+  error • Can't have modifier 'static' here • lib/features/layout/layout_screen.dart:251:3 • extraneous_modifier
+   info • The local variable '_soilBrushMinDiameterPx' starts with an underscore • lib/features/layout/layout_screen.dart:251:16 • no_leading_underscores_for_local_identifiers
+  error • Can't have modifier 'static' here • lib/features/layout/layout_screen.dart:252:3 • extraneous_modifier
+   info • The local variable '_soilBrushMaxDiameterPx' starts with an underscore • lib/features/layout/layout_screen.dart:252:16 • no_leading_underscores_for_local_identifiers
+  error • Can't have modifier 'static' here • lib/features/layout/layout_screen.dart:253:3 • extraneous_modifier
+   info • The local variable '_soilBrushDefaultDiameterPx' starts with an underscore • lib/features/layout/layout_screen.dart:253:16 • no_leading_underscores_for_local_identifiers
+  error • Can't have modifier 'static' here • lib/features/layout/layout_screen.dart:254:3 • extraneous_modifier
+   info • The local variable '_metersToFeet' starts with an underscore • lib/features/layout/layout_screen.dart:254:16 • no_leading_underscores_for_local_identifiers
+  error • Can't have modifier 'static' here • lib/features/layout/layout_screen.dart:255:3 • extraneous_modifier
+   info • The local variable '_squareMetersToSquareFeet' starts with an underscore • lib/features/layout/layout_screen.dart:255:16 • no_leading_underscores_for_local_identifiers
+  error • Can't have modifier 'static' here • lib/features/layout/layout_screen.dart:256:3 • extraneous_modifier
+   info • The local variable '_squareMetersToAcres' starts with an underscore • lib/features/layout/layout_screen.dart:256:16 • no_leading_underscores_for_local_identifiers
+  error • Can't have modifier 'static' here • lib/features/layout/layout_screen.dart:257:3 • extraneous_modifier
+   info • The local variable '_distanceCalculator' starts with an underscore • lib/features/layout/layout_screen.dart:257:28 • no_leading_underscores_for_local_identifiers
+  error • Can't have modifier 'static' here • lib/features/layout/layout_screen.dart:258:3 • extraneous_modifier
+   info • The local variable '_defaultZoom' starts with an underscore • lib/features/layout/layout_screen.dart:258:16 • no_leading_underscores_for_local_identifiers
+   info • The local variable '_mapController' starts with an underscore • lib/features/layout/layout_screen.dart:260:23 • no_leading_underscores_for_local_identifiers
+   info • The local variable '_camera' starts with an underscore • lib/features/layout/layout_screen.dart:262:14 • no_leading_underscores_for_local_identifiers
+   info • The local variable '_activeTool' starts with an underscore • lib/features/layout/layout_screen.dart:263:10 • no_leading_underscores_for_local_identifiers
+   info • The local variable '_spaceHeld' starts with an underscore • lib/features/layout/layout_screen.dart:264:8 • no_leading_underscores_for_local_identifiers
+   info • The local variable '_features' starts with an underscore • lib/features/layout/layout_screen.dart:266:30 • no_leading_underscores_for_local_identifiers
+   info • The local variable '_draftPoints' starts with an underscore • lib/features/layout/layout_screen.dart:267:25 • no_leading_underscores_for_local_identifiers
+   info • The local variable '_freehandBuffer' starts with an underscore • lib/features/layout/layout_screen.dart:268:25 • no_leading_underscores_for_local_identifiers
+   info • The local variable '_trackingPointerId' starts with an underscore • lib/features/layout/layout_screen.dart:270:8 • no_leading_underscores_for_local_identifiers
+   info • The local variable '_pointerDownPosition' starts with an underscore • lib/features/layout/layout_screen.dart:271:11 • no_leading_underscores_for_local_identifiers
+   info • The local variable '_dragThresholdMet' starts with an underscore • lib/features/layout/layout_screen.dart:272:8 • no_leading_underscores_for_local_identifiers
+   info • The local variable '_draggingVertex' starts with an underscore • lib/features/layout/layout_screen.dart:273:15 • no_leading_underscores_for_local_identifiers
+   info • The local variable '_dragVertexOriginalPoint' starts with an underscore • lib/features/layout/layout_screen.dart:274:14 • no_leading_underscores_for_local_identifiers
+   info • The local variable '_activeTransformHandle' starts with an underscore • lib/features/layout/layout_screen.dart:275:24 • no_leading_underscores_for_local_identifiers
+   info • The local variable '_transformOriginalPoints' starts with an underscore • lib/features/layout/layout_screen.dart:276:20 • no_leading_underscores_for_local_identifiers
+   info • The local variable '_transformCenterScreen' starts with an underscore • lib/features/layout/layout_screen.dart:277:11 • no_leading_underscores_for_local_identifiers
+   info • The local variable '_transformStartDistance' starts with an underscore • lib/features/layout/layout_screen.dart:278:11 • no_leading_underscores_for_local_identifiers
+   info • The local variable '_transformStartAngle' starts with an underscore • lib/features/layout/layout_screen.dart:279:11 • no_leading_underscores_for_local_identifiers
+   info • The local variable '_lastVertexTapAt' starts with an underscore • lib/features/layout/layout_screen.dart:281:13 • no_leading_underscores_for_local_identifiers
+   info • The local variable '_lastVertexTap' starts with an underscore • lib/features/layout/layout_screen.dart:282:15 • no_leading_underscores_for_local_identifiers
+   info • The local variable '_lastVertexTapPosition' starts with an underscore • lib/features/layout/layout_screen.dart:283:11 • no_leading_underscores_for_local_identifiers
+   info • The local variable '_hoverDraftPoint' starts with an underscore • lib/features/layout/layout_screen.dart:284:14 • no_leading_underscores_for_local_identifiers
+   info • The local variable '_hoverCanvasPosition' starts with an underscore • lib/features/layout/layout_screen.dart:285:11 • no_leading_underscores_for_local_identifiers
+   info • The local variable '_lastCameraUiUpdateAt' starts with an underscore • lib/features/layout/layout_screen.dart:286:12 • no_leading_underscores_for_local_identifiers
+   info • The local variable '_selectedFeatureId' starts with an underscore • lib/features/layout/layout_screen.dart:288:11 • no_leading_underscores_for_local_identifiers
+   info • The local variable '_statusMessage' starts with an underscore • lib/features/layout/layout_screen.dart:289:11 • no_leading_underscores_for_local_identifiers
+   info • The local variable '_defaultPlantKind' starts with an underscore • lib/features/layout/layout_screen.dart:290:11 • no_leading_underscores_for_local_identifiers
+   info • The local variable '_soilBrushDiameterPx' starts with an underscore • lib/features/layout/layout_screen.dart:291:10 • no_leading_underscores_for_local_identifiers
+   info • The local variable '_angleSnapEnabled' starts with an underscore • lib/features/layout/layout_screen.dart:292:8 • no_leading_underscores_for_local_identifiers
+   info • The local variable '_vertexSnapEnabled' starts with an underscore • lib/features/layout/layout_screen.dart:293:8 • no_leading_underscores_for_local_identifiers
+   info • The local variable '_snapOverrideHeld' starts with an underscore • lib/features/layout/layout_screen.dart:294:8 • no_leading_underscores_for_local_identifiers
+   info • The local variable '_isPersisting' starts with an underscore • lib/features/layout/layout_screen.dart:295:8 • no_leading_underscores_for_local_identifiers
+   info • The local variable '_showMapLayer' starts with an underscore • lib/features/layout/layout_screen.dart:296:8 • no_leading_underscores_for_local_identifiers
+   info • The local variable '_areas' starts with an underscore • lib/features/layout/layout_screen.dart:297:20 • no_leading_underscores_for_local_identifiers
+   info • The local variable '_editingArea' starts with an underscore • lib/features/layout/layout_screen.dart:298:9 • no_leading_underscores_for_local_identifiers
+   info • The local variable '_layoutNameController' starts with an underscore • lib/features/layout/layout_screen.dart:299:31 • no_leading_underscores_for_local_identifiers
+   info • The local variable '_updateCameraForUi' starts with an underscore • lib/features/layout/layout_screen.dart:302:8 • no_leading_underscores_for_local_identifiers
+  error • Undefined name 'mounted' • lib/features/layout/layout_screen.dart:305:10 • undefined_identifier
+  error • The method 'setState' isn't defined for the type '_ToolButton' • lib/features/layout/layout_screen.dart:313:5 • undefined_method
+   info • The local variable '_liveCamera' starts with an underscore • lib/features/layout/layout_screen.dart:318:14 • no_leading_underscores_for_local_identifiers
+warning • The declaration 'initState' isn't referenced • lib/features/layout/layout_screen.dart:327:8 • unused_element
+  error • The method 'initState' isn't defined in a superclass of '_ToolButton' • lib/features/layout/layout_screen.dart:328:11 • undefined_super_member
+  error • Local variable '_handleKeyEvent' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:329:42 • referenced_before_declaration
+  error • Local variable '_moveToCurrentLocation' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:330:5 • referenced_before_declaration
+  error • Local variable '_loadAreas' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:331:5 • referenced_before_declaration
+warning • The declaration 'dispose' isn't referenced • lib/features/layout/layout_screen.dart:335:8 • unused_element
+  error • Local variable '_handleKeyEvent' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:336:45 • referenced_before_declaration
+  error • The method 'dispose' isn't defined in a superclass of '_ToolButton' • lib/features/layout/layout_screen.dart:339:11 • undefined_super_member
+   info • The local variable '_gridIntervalForZoom' starts with an underscore • lib/features/layout/layout_screen.dart:342:10 • no_leading_underscores_for_local_identifiers
+   info • The local variable '_formatGridSize' starts with an underscore • lib/features/layout/layout_screen.dart:360:10 • no_leading_underscores_for_local_identifiers
+   info • The local variable '_randomId' starts with an underscore • lib/features/layout/layout_screen.dart:378:10 • no_leading_underscores_for_local_identifiers
+   info • The local variable '_syncToProvider' starts with an underscore • lib/features/layout/layout_screen.dart:386:8 • no_leading_underscores_for_local_identifiers
+  error • Undefined name 'ref' • lib/features/layout/layout_screen.dart:387:5 • undefined_identifier
+  error • Local variable '_polygonOutlineColor' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:392:26 • referenced_before_declaration
+  error • Local variable '_polygonOutlineWidth' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:393:26 • referenced_before_declaration
+  error • Local variable '_polylineColor' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:395:26 • referenced_before_declaration
+  error • Local variable '_colorForTool' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:398:26 • referenced_before_declaration
+  error • Local variable '_toolLabel' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:404:22 • referenced_before_declaration
+  error • Local variable '_toolIcon' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:405:21 • referenced_before_declaration
+   info • The local variable '_loadAreas' starts with an underscore • lib/features/layout/layout_screen.dart:417:16 • no_leading_underscores_for_local_identifiers
+  error • Undefined name 'ref' • lib/features/layout/layout_screen.dart:419:27 • undefined_identifier
+  error • Undefined name 'mounted' • lib/features/layout/layout_screen.dart:420:12 • undefined_identifier
+  error • The method 'setState' isn't defined for the type '_ToolButton' • lib/features/layout/layout_screen.dart:423:7 • undefined_method
+  error • Undefined name 'mounted' • lib/features/layout/layout_screen.dart:429:12 • undefined_identifier
+  error • The method 'setState' isn't defined for the type '_ToolButton' • lib/features/layout/layout_screen.dart:432:7 • undefined_method
+   info • The local variable '_serializeCanvas' starts with an underscore • lib/features/layout/layout_screen.dart:438:24 • no_leading_underscores_for_local_identifiers
+   info • The local variable '_loadCanvasFromJson' starts with an underscore • lib/features/layout/layout_screen.dart:472:8 • no_leading_underscores_for_local_identifiers
+  error • Local variable '_colorForTool' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:541:69 • referenced_before_declaration
+  error • Local variable '_defaultPropertiesForTool' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:542:46 • referenced_before_declaration
+  error • The method 'setState' isn't defined for the type '_ToolButton' • lib/features/layout/layout_screen.dart:562:7 • undefined_method
+   info • The local variable '_saveCurrentLayout' starts with an underscore • lib/features/layout/layout_screen.dart:584:16 • no_leading_underscores_for_local_identifiers
+  error • The method 'setState' isn't defined for the type '_ToolButton' • lib/features/layout/layout_screen.dart:587:7 • undefined_method
+  error • The method 'setState' isn't defined for the type '_ToolButton' • lib/features/layout/layout_screen.dart:594:7 • undefined_method
+  error • The method 'setState' isn't defined for the type '_ToolButton' • lib/features/layout/layout_screen.dart:600:5 • undefined_method
+  error • Undefined name 'ref' • lib/features/layout/layout_screen.dart:606:26 • undefined_identifier
+  error • Undefined name 'mounted' • lib/features/layout/layout_screen.dart:627:12 • undefined_identifier
+  error • The method 'setState' isn't defined for the type '_ToolButton' • lib/features/layout/layout_screen.dart:631:7 • undefined_method
+  error • Undefined name 'mounted' • lib/features/layout/layout_screen.dart:636:12 • undefined_identifier
+  error • The method 'setState' isn't defined for the type '_ToolButton' • lib/features/layout/layout_screen.dart:639:7 • undefined_method
+  error • Undefined name 'mounted' • lib/features/layout/layout_screen.dart:643:11 • undefined_identifier
+  error • The method 'setState' isn't defined for the type '_ToolButton' • lib/features/layout/layout_screen.dart:644:9 • undefined_method
+   info • The local variable '_openLayoutPicker' starts with an underscore • lib/features/layout/layout_screen.dart:651:16 • no_leading_underscores_for_local_identifiers
+  error • Undefined name 'mounted' • lib/features/layout/layout_screen.dart:655:10 • undefined_identifier
+  error • Undefined name 'context' • lib/features/layout/layout_screen.dart:660:16 • undefined_identifier
+  error • Undefined name 'mounted' • lib/features/layout/layout_screen.dart:691:10 • undefined_identifier
+  error • The method 'setState' isn't defined for the type '_ToolButton' • lib/features/layout/layout_screen.dart:696:5 • undefined_method
+   info • The local variable '_handleKeyEvent' starts with an underscore • lib/features/layout/layout_screen.dart:705:8 • no_leading_underscores_for_local_identifiers
+  error • The method 'setState' isn't defined for the type '_ToolButton' • lib/features/layout/layout_screen.dart:708:7 • undefined_method
+  error • The method 'setState' isn't defined for the type '_ToolButton' • lib/features/layout/layout_screen.dart:716:9 • undefined_method
+  error • The method 'setState' isn't defined for the type '_ToolButton' • lib/features/layout/layout_screen.dart:730:11 • undefined_method
+  error • Local variable '_deselectTool' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:737:9 • referenced_before_declaration
+  error • Local variable '_finalizeDraft' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:740:9 • referenced_before_declaration
+  error • Local variable '_deleteSelectedFeature' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:743:9 • referenced_before_declaration
+  error • Local variable '_undoLastDraftPoint' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:746:11 • referenced_before_declaration
+  error • Local variable '_switchTool' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:749:9 • referenced_before_declaration
+  error • Local variable '_switchTool' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:751:9 • referenced_before_declaration
+  error • Local variable '_switchTool' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:753:9 • referenced_before_declaration
+  error • Local variable '_switchTool' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:755:9 • referenced_before_declaration
+  error • Local variable '_switchTool' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:757:9 • referenced_before_declaration
+  error • Local variable '_switchTool' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:759:9 • referenced_before_declaration
+  error • Local variable '_switchTool' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:761:9 • referenced_before_declaration
+   info • The local variable '_moveToCurrentLocation' starts with an underscore • lib/features/layout/layout_screen.dart:768:16 • no_leading_underscores_for_local_identifiers
+  error • Undefined name 'mounted' • lib/features/layout/layout_screen.dart:776:13 • undefined_identifier
+  error • The method 'setState' isn't defined for the type '_ToolButton' • lib/features/layout/layout_screen.dart:777:11 • undefined_method
+  error • Undefined name 'mounted' • lib/features/layout/layout_screen.dart:785:12 • undefined_identifier
+  error • Undefined name 'mounted' • lib/features/layout/layout_screen.dart:791:11 • undefined_identifier
+  error • The method 'setState' isn't defined for the type '_ToolButton' • lib/features/layout/layout_screen.dart:792:9 • undefined_method
+   info • The local variable '_switchTool' starts with an underscore • lib/features/layout/layout_screen.dart:799:16 • no_leading_underscores_for_local_identifiers
+  error • Local variable '_deselectTool' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:801:13 • referenced_before_declaration
+  error • Local variable '_finalizeDraft' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:805:31 • referenced_before_declaration
+  error • Undefined name 'mounted' • lib/features/layout/layout_screen.dart:806:26 • undefined_identifier
+  error • The method 'setState' isn't defined for the type '_ToolButton' • lib/features/layout/layout_screen.dart:810:5 • undefined_method
+   info • The local variable '_deselectTool' starts with an underscore • lib/features/layout/layout_screen.dart:819:16 • no_leading_underscores_for_local_identifiers
+  error • Local variable '_finalizeDraft' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:820:31 • referenced_before_declaration
+  error • Undefined name 'mounted' • lib/features/layout/layout_screen.dart:821:26 • undefined_identifier
+  error • The method 'setState' isn't defined for the type '_ToolButton' • lib/features/layout/layout_screen.dart:824:5 • undefined_method
+   info • The local variable '_finalizeDraft' starts with an underscore • lib/features/layout/layout_screen.dart:833:16 • no_leading_underscores_for_local_identifiers
+  error • The method 'setState' isn't defined for the type '_ToolButton' • lib/features/layout/layout_screen.dart:839:9 • undefined_method
+  error • The method 'setState' isn't defined for the type '_ToolButton' • lib/features/layout/layout_screen.dart:848:7 • undefined_method
+  error • Local variable '_geometryForTool' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:856:26 • referenced_before_declaration
+  error • The method 'setState' isn't defined for the type '_ToolButton' • lib/features/layout/layout_screen.dart:862:11 • undefined_method
+  error • Local variable '_toolLabel' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:866:54 • referenced_before_declaration
+  error • The method 'setState' isn't defined for the type '_ToolButton' • lib/features/layout/layout_screen.dart:871:9 • undefined_method
+  error • Local variable '_polygonSelfIntersects' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:877:11 • referenced_before_declaration
+  error • The method 'setState' isn't defined for the type '_ToolButton' • lib/features/layout/layout_screen.dart:878:9 • undefined_method
+  error • Local variable '_overlapsSameToolPolygon' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:885:11 • referenced_before_declaration
+  error • The method 'setState' isn't defined for the type '_ToolButton' • lib/features/layout/layout_screen.dart:886:9 • undefined_method
+  error • Local variable '_toolLabel' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:887:25 • referenced_before_declaration
+  error • Local variable '_commitFeature' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:893:7 • referenced_before_declaration
+  error • The method 'setState' isn't defined for the type '_ToolButton' • lib/features/layout/layout_screen.dart:899:7 • undefined_method
+  error • Local variable '_toolLabel' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:904:18 • referenced_before_declaration
+  error • The method 'setState' isn't defined for the type '_ToolButton' • lib/features/layout/layout_screen.dart:917:11 • undefined_method
+  error • Local variable '_toolLabel' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:921:54 • referenced_before_declaration
+  error • The method 'setState' isn't defined for the type '_ToolButton' • lib/features/layout/layout_screen.dart:926:9 • undefined_method
+  error • Local variable '_commitFeature' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:932:7 • referenced_before_declaration
+  error • The method 'setState' isn't defined for the type '_ToolButton' • lib/features/layout/layout_screen.dart:938:7 • undefined_method
+  error • Local variable '_toolLabel' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:942:29 • referenced_before_declaration
+   info • The local variable '_commitFeature' starts with an underscore • lib/features/layout/layout_screen.dart:954:8 • no_leading_underscores_for_local_identifiers
+  error • Local variable '_colorForTool' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:965:14 • referenced_before_declaration
+  error • Local variable '_defaultPropertiesForTool' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:966:33 • referenced_before_declaration
+  error • The method 'setState' isn't defined for the type '_ToolButton' • lib/features/layout/layout_screen.dart:969:5 • undefined_method
+   info • The local variable '_placePlantAt' starts with an underscore • lib/features/layout/layout_screen.dart:976:16 • no_leading_underscores_for_local_identifiers
+  error • Local variable '_latLngFromInput' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:977:19 • referenced_before_declaration
+  error • Local variable '_showPlantKindDialog' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:982:50 • referenced_before_declaration
+  error • Undefined name 'mounted' • lib/features/layout/layout_screen.dart:983:10 • undefined_identifier
+  error • Local variable '_colorForTool' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:992:14 • referenced_before_declaration
+  error • The method 'setState' isn't defined for the type '_ToolButton' • lib/features/layout/layout_screen.dart:999:5 • undefined_method
+   info • The local variable '_clearDraft' starts with an underscore • lib/features/layout/layout_screen.dart:1008:8 • no_leading_underscores_for_local_identifiers
+  error • The method 'setState' isn't defined for the type '_ToolButton' • lib/features/layout/layout_screen.dart:1009:5 • undefined_method
+   info • The local variable '_undoLastDraftPoint' starts with an underscore • lib/features/layout/layout_screen.dart:1017:8 • no_leading_underscores_for_local_identifiers
+  error • The method 'setState' isn't defined for the type '_ToolButton' • lib/features/layout/layout_screen.dart:1021:5 • undefined_method
+   info • The local variable '_deleteSelectedFeature' starts with an underscore • lib/features/layout/layout_screen.dart:1027:8 • no_leading_underscores_for_local_identifiers
+  error • The method 'setState' isn't defined for the type '_ToolButton' • lib/features/layout/layout_screen.dart:1033:5 • undefined_method
+   info • The local variable '_toLatLng' starts with an underscore • lib/features/layout/layout_screen.dart:1041:14 • no_leading_underscores_for_local_identifiers
+   info • The local variable '_latLngFromInput' starts with an underscore • lib/features/layout/layout_screen.dart:1049:14 • no_leading_underscores_for_local_identifiers
+  error • Local variable '_nearestSnapVertex' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:1054:21 • referenced_before_declaration
+   info • The local variable '_nearestSnapVertex' starts with an underscore • lib/features/layout/layout_screen.dart:1058:14 • no_leading_underscores_for_local_identifiers
+  error • Local variable '_toScreen' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:1070:22 • referenced_before_declaration
+  error • Local variable '_toScreen' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:1089:24 • referenced_before_declaration
+   info • The local variable '_applyAngleSnapToDraftPoint' starts with an underscore • lib/features/layout/layout_screen.dart:1104:13 • no_leading_underscores_for_local_identifiers
+  error • Local variable '_toScreen' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:1109:20 • referenced_before_declaration
+  error • Local variable '_toScreen' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:1110:22 • referenced_before_declaration
+  error • Local variable '_toScreen' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:1111:23 • referenced_before_declaration
+  error • Local variable '_normalizeAngle' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:1128:19 • referenced_before_declaration
+   info • The local variable '_normalizeAngle' starts with an underscore • lib/features/layout/layout_screen.dart:1139:10 • no_leading_underscores_for_local_identifiers
+   info • The local variable '_toScreen' starts with an underscore • lib/features/layout/layout_screen.dart:1150:11 • no_leading_underscores_for_local_identifiers
+   info • The local variable '_onPointerDown' starts with an underscore • lib/features/layout/layout_screen.dart:1158:8 • no_leading_underscores_for_local_identifiers
+  error • The method 'setState' isn't defined for the type '_ToolButton' • lib/features/layout/layout_screen.dart:1165:9 • undefined_method
+  error • Local variable '_transformHandleHitAt' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:1185:26 • referenced_before_declaration
+  error • Local variable '_featureById' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:1187:23 • referenced_before_declaration
+  error • Local variable '_centroidScreen' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:1191:22 • referenced_before_declaration
+  error • The method 'setState' isn't defined for the type '_ToolButton' • lib/features/layout/layout_screen.dart:1206:7 • undefined_method
+  error • Local variable '_vertexHitAt' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:1213:23 • referenced_before_declaration
+  error • Local variable '_pointForVertexHit' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:1220:59 • referenced_before_declaration
+  error • The method 'setState' isn't defined for the type '_ToolButton' • lib/features/layout/layout_screen.dart:1223:7 • undefined_method
+   info • The local variable '_onPointerMove' starts with an underscore • lib/features/layout/layout_screen.dart:1230:8 • no_leading_underscores_for_local_identifiers
+  error • Local variable '_applyTransformHandle' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:1247:7 • referenced_before_declaration
+  error • Local variable '_updateVertexHit' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:1260:7 • referenced_before_declaration
+  error • Local variable '_toolSupportsFreehand' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:1264:10 • referenced_before_declaration
+  error • The method 'setState' isn't defined for the type '_ToolButton' • lib/features/layout/layout_screen.dart:1271:9 • undefined_method
+  error • The method 'setState' isn't defined for the type '_ToolButton' • lib/features/layout/layout_screen.dart:1294:11 • undefined_method
+   info • The local variable '_onPointerHover' starts with an underscore • lib/features/layout/layout_screen.dart:1302:8 • no_leading_underscores_for_local_identifiers
+  error • Undefined name 'mounted' • lib/features/layout/layout_screen.dart:1303:10 • undefined_identifier
+  error • The method 'setState' isn't defined for the type '_ToolButton' • lib/features/layout/layout_screen.dart:1312:5 • undefined_method
+  error • Local variable '_updateHoverDraftPoint' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:1315:5 • referenced_before_declaration
+   info • The local variable '_clearHoverState' starts with an underscore • lib/features/layout/layout_screen.dart:1318:8 • no_leading_underscores_for_local_identifiers
+  error • Undefined name 'mounted' • lib/features/layout/layout_screen.dart:1319:72 • undefined_identifier
+  error • The method 'setState' isn't defined for the type '_ToolButton' • lib/features/layout/layout_screen.dart:1322:5 • undefined_method
+   info • The local variable '_updateHoverDraftPoint' starts with an underscore • lib/features/layout/layout_screen.dart:1328:8 • no_leading_underscores_for_local_identifiers
+  error • Undefined name 'mounted' • lib/features/layout/layout_screen.dart:1329:10 • undefined_identifier
+  error • The method 'setState' isn't defined for the type '_ToolButton' • lib/features/layout/layout_screen.dart:1336:9 • undefined_method
+  error • The method 'setState' isn't defined for the type '_ToolButton' • lib/features/layout/layout_screen.dart:1345:9 • undefined_method
+  error • Local variable '_geometryForTool' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:1352:22 • referenced_before_declaration
+  error • The method 'setState' isn't defined for the type '_ToolButton' • lib/features/layout/layout_screen.dart:1355:9 • undefined_method
+  error • The method 'setState' isn't defined for the type '_ToolButton' • lib/features/layout/layout_screen.dart:1367:9 • undefined_method
+  error • The method 'setState' isn't defined for the type '_ToolButton' • lib/features/layout/layout_screen.dart:1374:5 • undefined_method
+warning • The value of the local variable 'get' isn't used • lib/features/layout/layout_screen.dart:1379:15 • unused_local_variable
+  error • Expected to find ';' • lib/features/layout/layout_screen.dart:1379:15 • expected_token
+  error • Expected to find ';' • lib/features/layout/layout_screen.dart:1379:19 • expected_token
+  error • Undefined name '_canvasCursor' • lib/features/layout/layout_screen.dart:1379:19 • undefined_identifier
+  error • Local variable '_transformHandleHitAt' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:1394:11 • referenced_before_declaration
+  error • Local variable '_vertexHitAt' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:1394:59 • referenced_before_declaration
+  error • Local variable '_featureHitAt' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:1397:34 • referenced_before_declaration
+warning • Dead code • lib/features/layout/layout_screen.dart:1409:3 • dead_code
+   info • The local variable '_onPointerUp' starts with an underscore • lib/features/layout/layout_screen.dart:1409:8 • no_leading_underscores_for_local_identifiers
+  error • The method 'setState' isn't defined for the type '_ToolButton' • lib/features/layout/layout_screen.dart:1431:7 • undefined_method
+  error • Local variable '_geometryForTool' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:1442:13 • referenced_before_declaration
+  error • Local variable '_handleVertexTap' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:1446:11 • referenced_before_declaration
+  error • Local variable '_validateMovedVertex' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:1449:9 • referenced_before_declaration
+  error • Local variable '_featureHitAt' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:1461:28 • referenced_before_declaration
+  error • Local variable '_selectFeature' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:1463:11 • referenced_before_declaration
+  error • Local variable '_openFeatureEditor' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:1464:11 • referenced_before_declaration
+  error • Local variable '_toolSupportsFreehand' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:1470:20 • referenced_before_declaration
+  error • Local variable '_commitFreehandStroke' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:1471:7 • referenced_before_declaration
+  error • Local variable '_handleToolTap' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:1475:5 • referenced_before_declaration
+   info • The local variable '_onPointerCancel' starts with an underscore • lib/features/layout/layout_screen.dart:1478:8 • no_leading_underscores_for_local_identifiers
+  error • Local variable '_updateVertexHit' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:1484:7 • referenced_before_declaration
+  error • The method 'setState' isn't defined for the type '_ToolButton' • lib/features/layout/layout_screen.dart:1499:7 • undefined_method
+   info • The local variable '_handleVertexTap' starts with an underscore • lib/features/layout/layout_screen.dart:1505:8 • no_leading_underscores_for_local_identifiers
+  error • Local variable '_deleteVertex' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:1520:7 • referenced_before_declaration
+   info • The local variable '_handleToolTap' starts with an underscore • lib/features/layout/layout_screen.dart:1532:8 • no_leading_underscores_for_local_identifiers
+  error • The method 'setState' isn't defined for the type '_ToolButton' • lib/features/layout/layout_screen.dart:1534:7 • undefined_method
+  error • Local variable '_geometryForTool' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:1540:13 • referenced_before_declaration
+  error • Local variable '_handlePolygonTap' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:1542:9 • referenced_before_declaration
+  error • Local variable '_handlePolylineTap' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:1544:9 • referenced_before_declaration
+   info • The local variable '_handlePolygonTap' starts with an underscore • lib/features/layout/layout_screen.dart:1552:8 • no_leading_underscores_for_local_identifiers
+  error • Local variable '_wouldCrossWhenAppending' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:1573:9 • referenced_before_declaration
+  error • The method 'setState' isn't defined for the type '_ToolButton' • lib/features/layout/layout_screen.dart:1574:7 • undefined_method
+  error • Local variable '_sameTypePolygonExistsAt' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:1576:15 • referenced_before_declaration
+  error • The method 'setState' isn't defined for the type '_ToolButton' • lib/features/layout/layout_screen.dart:1577:13 • undefined_method
+  error • Local variable '_toolLabel' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:1578:49 • referenced_before_declaration
+  error • Local variable '_toolLabel' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:1578:106 • referenced_before_declaration
+  error • The method 'setState' isn't defined for the type '_ToolButton' • lib/features/layout/layout_screen.dart:1587:5 • undefined_method
+   info • The local variable '_handlePolylineTap' starts with an underscore • lib/features/layout/layout_screen.dart:1593:8 • no_leading_underscores_for_local_identifiers
+  error • Local variable '_sameTypePolylineExistsAt' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:1594:13 • referenced_before_declaration
+  error • The method 'setState' isn't defined for the type '_ToolButton' • lib/features/layout/layout_screen.dart:1595:11 • undefined_method
+  error • Local variable '_toolLabel' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:1596:47 • referenced_before_declaration
+  error • Local variable '_toolLabel' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:1596:104 • referenced_before_declaration
+  error • The method 'setState' isn't defined for the type '_ToolButton' • lib/features/layout/layout_screen.dart:1608:5 • undefined_method
+   info • The local variable '_commitFreehandStroke' starts with an underscore • lib/features/layout/layout_screen.dart:1614:8 • no_leading_underscores_for_local_identifiers
+  error • The method 'setState' isn't defined for the type '_ToolButton' • lib/features/layout/layout_screen.dart:1616:7 • undefined_method
+  error • Local variable '_sampleSoilStrokePoints' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:1623:23 • referenced_before_declaration
+  error • The method 'setState' isn't defined for the type '_ToolButton' • lib/features/layout/layout_screen.dart:1625:9 • undefined_method
+  error • The method 'setState' isn't defined for the type '_ToolButton' • lib/features/layout/layout_screen.dart:1632:7 • undefined_method
+  error • Local variable '_soilStrokeBoundsProperties' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:1633:29 • referenced_before_declaration
+  error • Local variable '_colorForTool' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:1640:20 • referenced_before_declaration
+  error • Local variable '_defaultPropertiesForTool' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:1642:18 • referenced_before_declaration
+  error • Local variable '_rdpSimplify' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:1663:24 • referenced_before_declaration
+  error • The method 'setState' isn't defined for the type '_ToolButton' • lib/features/layout/layout_screen.dart:1668:5 • undefined_method
+   info • The local variable '_vertexHitAt' starts with an underscore • lib/features/layout/layout_screen.dart:1675:15 • no_leading_underscores_for_local_identifiers
+  error • Local variable '_isSoilBrushStroke' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:1686:11 • referenced_before_declaration
+   info • The local variable '_featureHitAt' starts with an underscore • lib/features/layout/layout_screen.dart:1707:16 • no_leading_underscores_for_local_identifiers
+  error • Local variable '_isSoilBrushStroke' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:1709:11 • referenced_before_declaration
+  error • Local variable '_featureContainsPosition' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:1712:11 • referenced_before_declaration
+   info • The local variable '_sameTypePolygonExistsAt' starts with an underscore • lib/features/layout/layout_screen.dart:1719:8 • no_leading_underscores_for_local_identifiers
+  error • Local variable '_featureContainsPosition' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:1728:11 • referenced_before_declaration
+   info • The local variable '_sameTypePolylineExistsAt' starts with an underscore • lib/features/layout/layout_screen.dart:1735:8 • no_leading_underscores_for_local_identifiers
+  error • Local variable '_featureContainsPosition' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:1744:11 • referenced_before_declaration
+   info • The local variable '_transformHandleHitAt' starts with an underscore • lib/features/layout/layout_screen.dart:1751:24 • no_leading_underscores_for_local_identifiers
+  error • Local variable '_featureById' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:1756:21 • referenced_before_declaration
+  error • Local variable '_transformHandlesForFeature' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:1763:21 • referenced_before_declaration
+   info • The local variable '_transformHandlesForFeature' starts with an underscore • lib/features/layout/layout_screen.dart:1775:22 • no_leading_underscores_for_local_identifiers
+  error • Local variable '_centroidScreen' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:1776:20 • referenced_before_declaration
+   info • The local variable '_centroidScreen' starts with an underscore • lib/features/layout/layout_screen.dart:1797:11 • no_leading_underscores_for_local_identifiers
+   info • The local variable '_applyTransformHandle' starts with an underscore • lib/features/layout/layout_screen.dart:1819:8 • no_leading_underscores_for_local_identifiers
+  error • Local variable '_featureById' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:1820:21 • referenced_before_declaration
+  error • Local variable '_polygonSelfIntersects' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:1878:9 • referenced_before_declaration
+  error • Local variable '_replaceFeature' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:1882:5 • referenced_before_declaration
+   info • The local variable '_featureContainsPosition' starts with an underscore • lib/features/layout/layout_screen.dart:1885:8 • no_leading_underscores_for_local_identifiers
+  error • Local variable '_isSoilBrushStroke' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:1886:9 • referenced_before_declaration
+  error • Local variable '_polylineHit' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:1894:16 • referenced_before_declaration
+  error • Local variable '_polygonHit' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:1896:16 • referenced_before_declaration
+   info • The local variable '_polylineHit' starts with an underscore • lib/features/layout/layout_screen.dart:1902:8 • no_leading_underscores_for_local_identifiers
+  error • Local variable '_distanceToSegment' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:1909:11 • referenced_before_declaration
+   info • The local variable '_polygonHit' starts with an underscore • lib/features/layout/layout_screen.dart:1916:8 • no_leading_underscores_for_local_identifiers
+  error • Local variable '_pointInPolygon' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:1922:9 • referenced_before_declaration
+  error • Local variable '_distanceToSegment' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:1928:11 • referenced_before_declaration
+   info • The local variable '_distanceToSegment' starts with an underscore • lib/features/layout/layout_screen.dart:1935:10 • no_leading_underscores_for_local_identifiers
+   info • The local variable '_pointInPolygon' starts with an underscore • lib/features/layout/layout_screen.dart:1951:8 • no_leading_underscores_for_local_identifiers
+   info • The local variable '_pointForVertexHit' starts with an underscore • lib/features/layout/layout_screen.dart:1967:14 • no_leading_underscores_for_local_identifiers
+  error • Local variable '_featureById' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:1971:12 • referenced_before_declaration
+   info • The local variable '_updateVertexHit' starts with an underscore • lib/features/layout/layout_screen.dart:1974:8 • no_leading_underscores_for_local_identifiers
+  error • The method 'setState' isn't defined for the type '_ToolButton' • lib/features/layout/layout_screen.dart:1976:7 • undefined_method
+  error • Local variable '_featureById' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:1982:21 • referenced_before_declaration
+  error • Local variable '_replaceFeature' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:1989:5 • referenced_before_declaration
+   info • The local variable '_validateMovedVertex' starts with an underscore • lib/features/layout/layout_screen.dart:1992:8 • no_leading_underscores_for_local_identifiers
+  error • Local variable '_geometryForTool' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:1994:11 • referenced_before_declaration
+  error • Local variable '_polygonSelfIntersects' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:1996:11 • referenced_before_declaration
+  error • The method 'setState' isn't defined for the type '_ToolButton' • lib/features/layout/layout_screen.dart:2001:9 • undefined_method
+  error • Local variable '_featureById' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:2008:21 • referenced_before_declaration
+  error • Local variable '_polygonSelfIntersects' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:2015:9 • referenced_before_declaration
+  error • The method 'setState' isn't defined for the type '_ToolButton' • lib/features/layout/layout_screen.dart:2020:7 • undefined_method
+  error • The method 'setState' isn't defined for the type '_ToolButton' • lib/features/layout/layout_screen.dart:2026:5 • undefined_method
+   info • The local variable '_deleteVertex' starts with an underscore • lib/features/layout/layout_screen.dart:2032:8 • no_leading_underscores_for_local_identifiers
+  error • The method 'setState' isn't defined for the type '_ToolButton' • lib/features/layout/layout_screen.dart:2037:7 • undefined_method
+  error • Local variable '_featureById' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:2044:21 • referenced_before_declaration
+  error • The method 'setState' isn't defined for the type '_ToolButton' • lib/features/layout/layout_screen.dart:2057:7 • undefined_method
+  error • Local variable '_toolLabel' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:2058:67 • referenced_before_declaration
+  error • Local variable '_polygonSelfIntersects' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:2064:58 • referenced_before_declaration
+  error • The method 'setState' isn't defined for the type '_ToolButton' • lib/features/layout/layout_screen.dart:2065:7 • undefined_method
+  error • Local variable '_replaceFeature' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:2071:5 • referenced_before_declaration
+  error • The method 'setState' isn't defined for the type '_ToolButton' • lib/features/layout/layout_screen.dart:2072:5 • undefined_method
+   info • The local variable '_selectFeature' starts with an underscore • lib/features/layout/layout_screen.dart:2078:8 • no_leading_underscores_for_local_identifiers
+  error • The method 'setState' isn't defined for the type '_ToolButton' • lib/features/layout/layout_screen.dart:2079:5 • undefined_method
+   info • The local variable '_openFeatureEditor' starts with an underscore • lib/features/layout/layout_screen.dart:2085:16 • no_leading_underscores_for_local_identifiers
+  error • Local variable '_featureById' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:2086:21 • referenced_before_declaration
+  error • Undefined name 'mounted' • lib/features/layout/layout_screen.dart:2087:29 • undefined_identifier
+  error • Undefined name 'context' • lib/features/layout/layout_screen.dart:2092:16 • undefined_identifier
+  error • The method '_FeatureEditorSheet' isn't defined for the type '_ToolButton' • lib/features/layout/layout_screen.dart:2095:29 • undefined_method
+  error • Local variable '_toolLabel' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:2097:20 • referenced_before_declaration
+  error • Undefined name 'mounted' • lib/features/layout/layout_screen.dart:2101:10 • undefined_identifier
+  error • Local variable '_featureById' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:2105:28 • referenced_before_declaration
+  error • Local variable '_replaceFeature' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:2117:5 • referenced_before_declaration
+  error • The method 'setState' isn't defined for the type '_ToolButton' • lib/features/layout/layout_screen.dart:2118:5 • undefined_method
+  error • Local variable '_toolLabel' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:2120:35 • referenced_before_declaration
+   info • The local variable '_showPlantKindDialog' starts with an underscore • lib/features/layout/layout_screen.dart:2124:19 • no_leading_underscores_for_local_identifiers
+  error • Undefined name 'context' • lib/features/layout/layout_screen.dart:2127:16 • undefined_identifier
+   info • The local variable '_featureById' starts with an underscore • lib/features/layout/layout_screen.dart:2158:19 • no_leading_underscores_for_local_identifiers
+   info • The local variable '_replaceFeature' starts with an underscore • lib/features/layout/layout_screen.dart:2167:8 • no_leading_underscores_for_local_identifiers
+  error • The method 'setState' isn't defined for the type '_ToolButton' • lib/features/layout/layout_screen.dart:2172:5 • undefined_method
+   info • The local variable '_polygonSelfIntersects' starts with an underscore • lib/features/layout/layout_screen.dart:2178:8 • no_leading_underscores_for_local_identifiers
+  error • Local variable '_segmentsIntersect' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:2195:13 • referenced_before_declaration
+   info • The local variable '_overlapsSameToolPolygon' starts with an underscore • lib/features/layout/layout_screen.dart:2209:8 • no_leading_underscores_for_local_identifiers
+  error • Local variable '_polygonsOverlap' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:2214:11 • referenced_before_declaration
+   info • The local variable '_polygonsOverlap' starts with an underscore • lib/features/layout/layout_screen.dart:2221:8 • no_leading_underscores_for_local_identifiers
+  error • Local variable '_segmentsIntersectInclusive' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:2230:13 • referenced_before_declaration
+  error • Local variable '_pointInPolygonWorld' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:2236:9 • referenced_before_declaration
+  error • Local variable '_pointInPolygonWorld' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:2236:45 • referenced_before_declaration
+   info • The local variable '_wouldCrossWhenAppending' starts with an underscore • lib/features/layout/layout_screen.dart:2243:8 • no_leading_underscores_for_local_identifiers
+  error • Local variable '_segmentsIntersect' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:2255:11 • referenced_before_declaration
+   info • The local variable '_segmentsIntersect' starts with an underscore • lib/features/layout/layout_screen.dart:2262:8 • no_leading_underscores_for_local_identifiers
+  error • Local variable '_orientation' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:2268:16 • referenced_before_declaration
+  error • Local variable '_orientation' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:2269:16 • referenced_before_declaration
+  error • Local variable '_orientation' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:2270:16 • referenced_before_declaration
+  error • Local variable '_orientation' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:2271:16 • referenced_before_declaration
+   info • The local variable '_segmentsIntersectInclusive' starts with an underscore • lib/features/layout/layout_screen.dart:2276:8 • no_leading_underscores_for_local_identifiers
+  error • Local variable '_orientation' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:2282:16 • referenced_before_declaration
+  error • Local variable '_orientation' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:2283:16 • referenced_before_declaration
+  error • Local variable '_orientation' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:2284:16 • referenced_before_declaration
+  error • Local variable '_orientation' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:2285:16 • referenced_before_declaration
+  error • Local variable '_pointOnSegmentWorld' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:2291:20 • referenced_before_declaration
+  error • Local variable '_pointOnSegmentWorld' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:2294:20 • referenced_before_declaration
+  error • Local variable '_pointOnSegmentWorld' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:2297:20 • referenced_before_declaration
+  error • Local variable '_pointOnSegmentWorld' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:2300:20 • referenced_before_declaration
+   info • The local variable '_pointOnSegmentWorld' starts with an underscore • lib/features/layout/layout_screen.dart:2307:8 • no_leading_underscores_for_local_identifiers
+   info • The local variable '_pointInPolygonWorld' starts with an underscore • lib/features/layout/layout_screen.dart:2315:8 • no_leading_underscores_for_local_identifiers
+  error • Local variable '_orientation' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:2320:11 • referenced_before_declaration
+   info • The local variable '_orientation' starts with an underscore • lib/features/layout/layout_screen.dart:2336:7 • no_leading_underscores_for_local_identifiers
+   info • The local variable '_rdpSimplify' starts with an underscore • lib/features/layout/layout_screen.dart:2345:19 • no_leading_underscores_for_local_identifiers
+  error • Local variable '_perpendicularDistance' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:2353:24 • referenced_before_declaration
+   info • The local variable '_perpendicularDistance' starts with an underscore • lib/features/layout/layout_screen.dart:2372:10 • no_leading_underscores_for_local_identifiers
+   info • The local variable '_geometryForTool' starts with an underscore • lib/features/layout/layout_screen.dart:2390:17 • no_leading_underscores_for_local_identifiers
+   info • The local variable '_toolSupportsFreehand' starts with an underscore • lib/features/layout/layout_screen.dart:2402:8 • no_leading_underscores_for_local_identifiers
+   info • The local variable '_isSoilBrushStroke' starts with an underscore • lib/features/layout/layout_screen.dart:2417:8 • no_leading_underscores_for_local_identifiers
+   info • The local variable '_soilBrushDiameterForFeature' starts with an underscore • lib/features/layout/layout_screen.dart:2421:10 • no_leading_underscores_for_local_identifiers
+   info • The local variable '_sampleSoilStrokePoints' starts with an underscore • lib/features/layout/layout_screen.dart:2429:19 • no_leading_underscores_for_local_identifiers
+   info • The local variable '_soilStrokeMaybeVisible' starts with an underscore • lib/features/layout/layout_screen.dart:2472:8 • no_leading_underscores_for_local_identifiers
+   info • The local variable '_soilStrokeBoundsProperties' starts with an underscore • lib/features/layout/layout_screen.dart:2499:23 • no_leading_underscores_for_local_identifiers
+   info • The local variable '_colorForTool' starts with an underscore • lib/features/layout/layout_screen.dart:2521:9 • no_leading_underscores_for_local_identifiers
+   info • The local variable '_polygonOutlineColor' starts with an underscore • lib/features/layout/layout_screen.dart:2533:9 • no_leading_underscores_for_local_identifiers
+   info • The local variable '_polygonOutlineWidth' starts with an underscore • lib/features/layout/layout_screen.dart:2543:10 • no_leading_underscores_for_local_identifiers
+   info • The local variable '_polylineColor' starts with an underscore • lib/features/layout/layout_screen.dart:2554:9 • no_leading_underscores_for_local_identifiers
+   info • The local variable '_draftStrokeColor' starts with an underscore • lib/features/layout/layout_screen.dart:2563:9 • no_leading_underscores_for_local_identifiers
+   info • The local variable '_draftStrokeWidth' starts with an underscore • lib/features/layout/layout_screen.dart:2571:10 • no_leading_underscores_for_local_identifiers
+   info • The local variable '_formatSegmentLength' starts with an underscore • lib/features/layout/layout_screen.dart:2579:10 • no_leading_underscores_for_local_identifiers
+   info • The local variable '_formatArea' starts with an underscore • lib/features/layout/layout_screen.dart:2590:10 • no_leading_underscores_for_local_identifiers
+   info • The local variable '_shouldShowEditOverlayForFeature' starts with an underscore • lib/features/layout/layout_screen.dart:2605:8 • no_leading_underscores_for_local_identifiers
+   info • The local variable '_addSegmentLengthLabels' starts with an underscore • lib/features/layout/layout_screen.dart:2610:8 • no_leading_underscores_for_local_identifiers
+  error • The method '_SegmentLengthBadge' isn't defined for the type '_ToolButton' • lib/features/layout/layout_screen.dart:2648:34 • undefined_method
+   info • The local variable '_addPolygonAreaLabel' starts with an underscore • lib/features/layout/layout_screen.dart:2655:8 • no_leading_underscores_for_local_identifiers
+  error • Local variable '_centroidWorld' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:2663:20 • referenced_before_declaration
+  error • Local variable '_polygonAreaSquareMeters' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:2668:30 • referenced_before_declaration
+  error • The method '_SegmentLengthBadge' isn't defined for the type '_ToolButton' • lib/features/layout/layout_screen.dart:2711:32 • undefined_method
+   info • The local variable '_centroidWorld' starts with an underscore • lib/features/layout/layout_screen.dart:2717:14 • no_leading_underscores_for_local_identifiers
+   info • The local variable '_polygonAreaSquareMeters' starts with an underscore • lib/features/layout/layout_screen.dart:2730:10 • no_leading_underscores_for_local_identifiers
+   info • The local variable '_defaultPropertiesForTool' starts with an underscore • lib/features/layout/layout_screen.dart:2761:23 • no_leading_underscores_for_local_identifiers
+   info • The local variable '_toolLabel' starts with an underscore • lib/features/layout/layout_screen.dart:2785:10 • no_leading_underscores_for_local_identifiers
+   info • The local variable '_toolIcon' starts with an underscore • lib/features/layout/layout_screen.dart:2797:12 • no_leading_underscores_for_local_identifiers
+warning • The value of the local variable 'get' isn't used • lib/features/layout/layout_screen.dart:2809:10 • unused_local_variable
+  error • Expected to find ';' • lib/features/layout/layout_screen.dart:2809:10 • expected_token
+  error • The name 'get' is already defined • lib/features/layout/layout_screen.dart:2809:10 • duplicate_definition
+  error • Expected to find ';' • lib/features/layout/layout_screen.dart:2809:14 • expected_token
+  error • Undefined name '_statusLine' • lib/features/layout/layout_screen.dart:2809:14 • undefined_identifier
+warning • The value of the local variable 'get' isn't used • lib/features/layout/layout_screen.dart:2840:7 • unused_local_variable
+  error • Expected to find ';' • lib/features/layout/layout_screen.dart:2840:7 • expected_token
+  error • The name 'get' is already defined • lib/features/layout/layout_screen.dart:2840:7 • duplicate_definition
+  error • Expected to find ';' • lib/features/layout/layout_screen.dart:2840:11 • expected_token
+  error • Undefined name '_mapFlags' • lib/features/layout/layout_screen.dart:2840:11 • undefined_identifier
+warning • The declaration 'build' isn't referenced • lib/features/layout/layout_screen.dart:2856:10 • unused_element
+  error • Local variable '_buildCanvas' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:2858:20 • referenced_before_declaration
+  error • Undefined name 'ref' • lib/features/layout/layout_screen.dart:2862:5 • undefined_identifier
+  error • Undefined name 'mounted' • lib/features/layout/layout_screen.dart:2863:12 • undefined_identifier
+  error • The method 'setState' isn't defined for the type '_ToolButton' • lib/features/layout/layout_screen.dart:2884:9 • undefined_method
+  error • Local variable '_buildSecondaryToolbar' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:2895:11 • referenced_before_declaration
+  error • Local variable '_buildPrimaryToolbar' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:2900:23 • referenced_before_declaration
+  error • Local variable '_buildPrimaryToolbar' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:2906:23 • referenced_before_declaration
+   info • The local variable '_buildCanvas' starts with an underscore • lib/features/layout/layout_screen.dart:2916:10 • no_leading_underscores_for_local_identifiers
+  error • The method '_PlantMarker' isn't defined for the type '_ToolButton' • lib/features/layout/layout_screen.dart:2973:22 • undefined_method
+  error • The method '_VertexDot' isn't defined for the type '_ToolButton' • lib/features/layout/layout_screen.dart:3015:22 • undefined_method
+  error • The name '_HandleDot' isn't a class • lib/features/layout/layout_screen.dart:3036:30 • creation_with_non_type
+  error • The name '_HandleDot' isn't a class • lib/features/layout/layout_screen.dart:3049:30 • creation_with_non_type
+  error • The method '_VertexDot' isn't defined for the type '_ToolButton' • lib/features/layout/layout_screen.dart:3119:20 • undefined_method
+  error • Undefined name '_mapFlags' • lib/features/layout/layout_screen.dart:3138:59 • undefined_identifier
+  error • The method '_SoilStrokesPainter' isn't defined for the type '_ToolButton' • lib/features/layout/layout_screen.dart:3163:28 • undefined_method
+  error • The method '_GridPainter' isn't defined for the type '_ToolButton' • lib/features/layout/layout_screen.dart:3177:26 • undefined_method
+  error • Undefined name '_canvasCursor' • lib/features/layout/layout_screen.dart:3184:21 • undefined_identifier
+  error • The method '_SoilBrushCursor' isn't defined for the type '_ToolButton' • lib/features/layout/layout_screen.dart:3201:22 • undefined_method
+  error • Undefined name '_statusLine' • lib/features/layout/layout_screen.dart:3248:19 • undefined_identifier
+   info • The local variable '_buildSecondaryToolbar' starts with an underscore • lib/features/layout/layout_screen.dart:3263:10 • no_leading_underscores_for_local_identifiers
+  error • Undefined name 'context' • lib/features/layout/layout_screen.dart:3264:35 • undefined_identifier
+  error • Undefined name 'context' • lib/features/layout/layout_screen.dart:3265:29 • undefined_identifier
+  error • Undefined name 'context' • lib/features/layout/layout_screen.dart:3300:27 • undefined_identifier
+  error • Undefined name 'context' • lib/features/layout/layout_screen.dart:3306:29 • undefined_identifier
+  error • The method 'setState' isn't defined for the type '_ToolButton' • lib/features/layout/layout_screen.dart:3339:11 • undefined_method
+  error • The method 'setState' isn't defined for the type '_ToolButton' • lib/features/layout/layout_screen.dart:3349:11 • undefined_method
+  error • The method 'setState' isn't defined for the type '_ToolButton' • lib/features/layout/layout_screen.dart:3359:11 • undefined_method
+  error • The method 'setState' isn't defined for the type '_ToolButton' • lib/features/layout/layout_screen.dart:3396:25 • undefined_method
+   info • The local variable '_buildPrimaryToolbar' starts with an underscore • lib/features/layout/layout_screen.dart:3458:10 • no_leading_underscores_for_local_identifiers
+  error • Undefined name 'mounted' • lib/features/layout/layout_screen.dart:3488:20 • undefined_identifier
+  error • The method 'setState' isn't defined for the type '_ToolButton' • lib/features/layout/layout_screen.dart:3491:15 • undefined_method
+  error • Undefined name 'context' • lib/features/layout/layout_screen.dart:3503:22 • undefined_identifier
+  error • Classes can't be declared inside other classes • lib/features/layout/layout_screen.dart:3535:1 • class_in_class
+  error • Expected a class member • lib/features/layout/layout_screen.dart:3535:18 • expected_class_member
+   info • Missing type annotation • lib/features/layout/layout_screen.dart:3535:26 • strict_top_level_inference
+   info • The variable name 'StatelessWidget' isn't a lowerCamelCase identifier • lib/features/layout/layout_screen.dart:3535:26 • non_constant_identifier_names
+  error • Methods must have an explicit list of parameters • lib/features/layout/layout_screen.dart:3535:26 • missing_method_parameters
+  error • The name 'StatelessWidget' is already defined • lib/features/layout/layout_screen.dart:3535:26 • duplicate_definition
+  error • The name '_VertexDot' isn't a class • lib/features/layout/layout_screen.dart:3536:9 • creation_with_non_type
+   info • 'required' is deprecated and shouldn't be used. In Dart 2.12 and later, use the built-in `required` keyword to mark a named parameter as required • lib/features/layout/layout_screen.dart:3536:21 • deprecated_member_use
+  error • Expected to find ',' • lib/features/layout/layout_screen.dart:3536:30 • expected_token
+  error • The setter 'accent' isn't defined for the type '_ToolButton' • lib/features/layout/layout_screen.dart:3536:50 • undefined_setter
+warning • The declaration 'build' isn't referenced • lib/features/layout/layout_screen.dart:3542:10 • unused_element
+  error • The final variable 'accent' can't be read because it's potentially unassigned at this point • lib/features/layout/layout_screen.dart:3546:16 • read_potentially_unassigned_final
+  error • The final variable 'selected' can't be read because it's potentially unassigned at this point • lib/features/layout/layout_screen.dart:3548:18 • read_potentially_unassigned_final
+  error • The final variable 'selected' can't be read because it's potentially unassigned at this point • lib/features/layout/layout_screen.dart:3549:18 • read_potentially_unassigned_final
+  error • Classes can't be declared inside other classes • lib/features/layout/layout_screen.dart:3559:1 • class_in_class
+  error • Expected a class member • lib/features/layout/layout_screen.dart:3559:27 • expected_class_member
+   info • Missing type annotation • lib/features/layout/layout_screen.dart:3559:35 • strict_top_level_inference
+   info • The variable name 'StatelessWidget' isn't a lowerCamelCase identifier • lib/features/layout/layout_screen.dart:3559:35 • non_constant_identifier_names
+  error • Methods must have an explicit list of parameters • lib/features/layout/layout_screen.dart:3559:35 • missing_method_parameters
+  error • The name 'StatelessWidget' is already defined • lib/features/layout/layout_screen.dart:3559:35 • duplicate_definition
+  error • The name '_SegmentLengthBadge' isn't a class • lib/features/layout/layout_screen.dart:3560:9 • creation_with_non_type
+   info • 'required' is deprecated and shouldn't be used. In Dart 2.12 and later, use the built-in `required` keyword to mark a named parameter as required • lib/features/layout/layout_screen.dart:3560:30 • deprecated_member_use
+  error • Expected to find ',' • lib/features/layout/layout_screen.dart:3560:39 • expected_token
+warning • The declaration 'build' isn't referenced • lib/features/layout/layout_screen.dart:3565:10 • unused_element
+  error • The final variable 'label' can't be read because it's potentially unassigned at this point • lib/features/layout/layout_screen.dart:3579:13 • read_potentially_unassigned_final
+  error • Arguments of a constant creation must be constant expressions • lib/features/layout/layout_screen.dart:3586:5 • const_with_non_constant_argument
+  error • Expected an identifier • lib/features/layout/layout_screen.dart:3586:5 • missing_identifier
+  error • Expected to find ')' • lib/features/layout/layout_screen.dart:3586:5 • expected_token
+  error • Classes can't be declared inside other classes • lib/features/layout/layout_screen.dart:3597:1 • class_in_class
+  error • Expected a class member • lib/features/layout/layout_screen.dart:3597:20 • expected_class_member
+   info • Missing type annotation • lib/features/layout/layout_screen.dart:3597:28 • strict_top_level_inference
+   info • The variable name 'StatelessWidget' isn't a lowerCamelCase identifier • lib/features/layout/layout_screen.dart:3597:28 • non_constant_identifier_names
+  error • Methods must have an explicit list of parameters • lib/features/layout/layout_screen.dart:3597:28 • missing_method_parameters
+  error • The name 'StatelessWidget' is already defined • lib/features/layout/layout_screen.dart:3597:28 • duplicate_definition
+  error • The name '_PlantMarker' isn't a class • lib/features/layout/layout_screen.dart:3598:9 • creation_with_non_type
+   info • 'required' is deprecated and shouldn't be used. In Dart 2.12 and later, use the built-in `required` keyword to mark a named parameter as required • lib/features/layout/layout_screen.dart:3598:23 • deprecated_member_use
+  error • Expected to find ',' • lib/features/layout/layout_screen.dart:3598:32 • expected_token
+   info • 'required' is deprecated and shouldn't be used. In Dart 2.12 and later, use the built-in `required` keyword to mark a named parameter as required • lib/features/layout/layout_screen.dart:3598:47 • deprecated_member_use
+  error • Expected to find ',' • lib/features/layout/layout_screen.dart:3598:56 • expected_token
+warning • The declaration 'build' isn't referenced • lib/features/layout/layout_screen.dart:3604:10 • unused_element
+  error • The final variable 'label' can't be read because it's potentially unassigned at this point • lib/features/layout/layout_screen.dart:3606:16 • read_potentially_unassigned_final
+  error • The final variable 'selected' can't be read because it's potentially unassigned at this point • lib/features/layout/layout_screen.dart:3609:15 • read_potentially_unassigned_final
+  error • The final variable 'selected' can't be read because it's potentially unassigned at this point • lib/features/layout/layout_screen.dart:3610:16 • read_potentially_unassigned_final
+  error • Classes can't be declared inside other classes • lib/features/layout/layout_screen.dart:3616:1 • class_in_class
+  error • Expected a class member • lib/features/layout/layout_screen.dart:3616:18 • expected_class_member
+   info • Missing type annotation • lib/features/layout/layout_screen.dart:3616:26 • strict_top_level_inference
+   info • The variable name 'StatelessWidget' isn't a lowerCamelCase identifier • lib/features/layout/layout_screen.dart:3616:26 • non_constant_identifier_names
+  error • Methods must have an explicit list of parameters • lib/features/layout/layout_screen.dart:3616:26 • missing_method_parameters
+  error • The name 'StatelessWidget' is already defined • lib/features/layout/layout_screen.dart:3616:26 • duplicate_definition
+  error • The name '_HandleDot' isn't a class • lib/features/layout/layout_screen.dart:3617:9 • creation_with_non_type
+   info • 'required' is deprecated and shouldn't be used. In Dart 2.12 and later, use the built-in `required` keyword to mark a named parameter as required • lib/features/layout/layout_screen.dart:3617:21 • deprecated_member_use
+  error • Expected to find ',' • lib/features/layout/layout_screen.dart:3617:30 • expected_token
+warning • The declaration 'build' isn't referenced • lib/features/layout/layout_screen.dart:3622:10 • unused_element
+  error • The final variable 'icon' can't be read because it's potentially unassigned at this point • lib/features/layout/layout_screen.dart:3632:19 • read_potentially_unassigned_final
+  error • Classes can't be declared inside other classes • lib/features/layout/layout_screen.dart:3637:1 • class_in_class
+  error • Expected a class member • lib/features/layout/layout_screen.dart:3637:24 • expected_class_member
+   info • Missing type annotation • lib/features/layout/layout_screen.dart:3637:32 • strict_top_level_inference
+   info • The variable name 'StatelessWidget' isn't a lowerCamelCase identifier • lib/features/layout/layout_screen.dart:3637:32 • non_constant_identifier_names
+  error • Methods must have an explicit list of parameters • lib/features/layout/layout_screen.dart:3637:32 • missing_method_parameters
+  error • The name 'StatelessWidget' is already defined • lib/features/layout/layout_screen.dart:3637:32 • duplicate_definition
+  error • The name '_SoilBrushCursor' isn't a class • lib/features/layout/layout_screen.dart:3638:9 • creation_with_non_type
+   info • 'required' is deprecated and shouldn't be used. In Dart 2.12 and later, use the built-in `required` keyword to mark a named parameter as required • lib/features/layout/layout_screen.dart:3638:27 • deprecated_member_use
+  error • Expected to find ',' • lib/features/layout/layout_screen.dart:3638:36 • expected_token
+  error • The getter 'diameter' isn't defined for the type '_ToolButton' • lib/features/layout/layout_screen.dart:3638:41 • undefined_getter
+warning • The declaration 'build' isn't referenced • lib/features/layout/layout_screen.dart:3643:10 • unused_element
+  error • The final variable 'diameter' can't be read because it's potentially unassigned at this point • lib/features/layout/layout_screen.dart:3645:14 • read_potentially_unassigned_final
+  error • The final variable 'diameter' can't be read because it's potentially unassigned at this point • lib/features/layout/layout_screen.dart:3646:15 • read_potentially_unassigned_final
+  error • Classes can't be declared inside other classes • lib/features/layout/layout_screen.dart:3691:1 • class_in_class
+  error • Expected a class member • lib/features/layout/layout_screen.dart:3691:27 • expected_class_member
+   info • Missing type annotation • lib/features/layout/layout_screen.dart:3691:35 • strict_top_level_inference
+   info • The variable name 'CustomPainter' isn't a lowerCamelCase identifier • lib/features/layout/layout_screen.dart:3691:35 • non_constant_identifier_names
+  error • Methods must have an explicit list of parameters • lib/features/layout/layout_screen.dart:3691:35 • missing_method_parameters
+  error • The name '_SoilStrokesPainter' isn't a class • lib/features/layout/layout_screen.dart:3692:9 • creation_with_non_type
+   info • 'required' is deprecated and shouldn't be used. In Dart 2.12 and later, use the built-in `required` keyword to mark a named parameter as required • lib/features/layout/layout_screen.dart:3693:5 • deprecated_member_use
+  error • Expected to find ',' • lib/features/layout/layout_screen.dart:3693:14 • expected_token
+  error • The getter 'camera' isn't defined for the type '_ToolButton' • lib/features/layout/layout_screen.dart:3693:19 • undefined_getter
+   info • 'required' is deprecated and shouldn't be used. In Dart 2.12 and later, use the built-in `required` keyword to mark a named parameter as required • lib/features/layout/layout_screen.dart:3694:5 • deprecated_member_use
+  error • Expected to find ',' • lib/features/layout/layout_screen.dart:3694:14 • expected_token
+  error • The getter 'strokes' isn't defined for the type '_ToolButton' • lib/features/layout/layout_screen.dart:3694:19 • undefined_getter
+   info • 'required' is deprecated and shouldn't be used. In Dart 2.12 and later, use the built-in `required` keyword to mark a named parameter as required • lib/features/layout/layout_screen.dart:3695:5 • deprecated_member_use
+  error • Expected to find ',' • lib/features/layout/layout_screen.dart:3695:14 • expected_token
+  error • The getter 'previewPoints' isn't defined for the type '_ToolButton' • lib/features/layout/layout_screen.dart:3695:19 • undefined_getter
+   info • 'required' is deprecated and shouldn't be used. In Dart 2.12 and later, use the built-in `required` keyword to mark a named parameter as required • lib/features/layout/layout_screen.dart:3696:5 • deprecated_member_use
+  error • Expected to find ',' • lib/features/layout/layout_screen.dart:3696:14 • expected_token
+  error • The getter 'previewDiameter' isn't defined for the type '_ToolButton' • lib/features/layout/layout_screen.dart:3696:19 • undefined_getter
+warning • The declaration 'paint' isn't referenced • lib/features/layout/layout_screen.dart:3705:8 • unused_element
+  error • The final variable 'camera' can't be read because it's potentially unassigned at this point • lib/features/layout/layout_screen.dart:3718:24 • read_potentially_unassigned_final
+  error • The final variable 'strokes' can't be read because it's potentially unassigned at this point • lib/features/layout/layout_screen.dart:3740:26 • read_potentially_unassigned_final
+  error • The final variable 'previewPoints' can't be read because it's potentially unassigned at this point • lib/features/layout/layout_screen.dart:3744:21 • read_potentially_unassigned_final
+  error • The final variable 'previewDiameter' can't be read because it's potentially unassigned at this point • lib/features/layout/layout_screen.dart:3745:34 • read_potentially_unassigned_final
+warning • The declaration 'shouldRepaint' isn't referenced • lib/features/layout/layout_screen.dart:3752:8 • unused_element
+  error • The 'covariant' keyword can only be used for parameters in instance methods or before non-final instance fields • lib/features/layout/layout_screen.dart:3752:22 • invalid_use_of_covariant
+  error • Undefined class '_SoilStrokesPainter' • lib/features/layout/layout_screen.dart:3752:32 • undefined_class
+  error • The final variable 'camera' can't be read because it's potentially unassigned at this point • lib/features/layout/layout_screen.dart:3753:41 • read_potentially_unassigned_final
+  error • The final variable 'camera' can't be read because it's potentially unassigned at this point • lib/features/layout/layout_screen.dart:3754:36 • read_potentially_unassigned_final
+  error • The final variable 'strokes' can't be read because it's potentially unassigned at this point • lib/features/layout/layout_screen.dart:3755:39 • read_potentially_unassigned_final
+  error • The final variable 'previewPoints' can't be read because it's potentially unassigned at this point • lib/features/layout/layout_screen.dart:3756:46 • read_potentially_unassigned_final
+warning • Dead code • lib/features/layout/layout_screen.dart:3756:59 • dead_code
+  error • The final variable 'previewDiameter' can't be read because it's potentially unassigned at this point • lib/features/layout/layout_screen.dart:3757:40 • read_potentially_unassigned_final
+  error • Classes can't be declared inside other classes • lib/features/layout/layout_screen.dart:3761:1 • class_in_class
+  error • Expected a class member • lib/features/layout/layout_screen.dart:3761:27 • expected_class_member
+   info • Missing type annotation • lib/features/layout/layout_screen.dart:3761:35 • strict_top_level_inference
+   info • The variable name 'StatefulWidget' isn't a lowerCamelCase identifier • lib/features/layout/layout_screen.dart:3761:35 • non_constant_identifier_names
+  error • Methods must have an explicit list of parameters • lib/features/layout/layout_screen.dart:3761:35 • missing_method_parameters
+  error • The name '_FeatureEditorSheet' isn't a class • lib/features/layout/layout_screen.dart:3762:9 • creation_with_non_type
+   info • 'required' is deprecated and shouldn't be used. In Dart 2.12 and later, use the built-in `required` keyword to mark a named parameter as required • lib/features/layout/layout_screen.dart:3762:30 • deprecated_member_use
+  error • Expected to find ',' • lib/features/layout/layout_screen.dart:3762:39 • expected_token
+  error • The getter 'feature' isn't defined for the type '_ToolButton' • lib/features/layout/layout_screen.dart:3762:44 • undefined_getter
+   info • 'required' is deprecated and shouldn't be used. In Dart 2.12 and later, use the built-in `required` keyword to mark a named parameter as required • lib/features/layout/layout_screen.dart:3762:53 • deprecated_member_use
+  error • Expected to find ',' • lib/features/layout/layout_screen.dart:3762:62 • expected_token
+  error • The getter 'toolLabel' isn't defined for the type '_ToolButton' • lib/features/layout/layout_screen.dart:3762:67 • undefined_getter
+warning • The value of the local variable 'feature' isn't used • lib/features/layout/layout_screen.dart:3764:24 • unused_local_variable
+warning • The value of the local variable 'toolLabel' isn't used • lib/features/layout/layout_screen.dart:3765:16 • unused_local_variable
+  error • State isn't a type • lib/features/layout/layout_screen.dart:3768:3 • not_a_type
+  error • The name '_FeatureEditorSheet' isn't a type, so it can't be used as a type argument • lib/features/layout/layout_screen.dart:3768:9 • non_type_as_type_argument
+warning • The declaration 'createState' isn't referenced • lib/features/layout/layout_screen.dart:3768:30 • unused_element
+  error • The method '_FeatureEditorSheetState' isn't defined for the type '_ToolButton' • lib/features/layout/layout_screen.dart:3768:47 • undefined_method
+  error • Classes can't be declared inside other classes • lib/features/layout/layout_screen.dart:3771:1 • class_in_class
+  error • Expected a class member • lib/features/layout/layout_screen.dart:3771:32 • expected_class_member
+   info • Missing type annotation • lib/features/layout/layout_screen.dart:3771:40 • strict_top_level_inference
+   info • The variable name 'State' isn't a lowerCamelCase identifier • lib/features/layout/layout_screen.dart:3771:40 • non_constant_identifier_names
+  error • Methods must have an explicit list of parameters • lib/features/layout/layout_screen.dart:3771:40 • missing_method_parameters
+   info • The local variable '_nameController' starts with an underscore • lib/features/layout/layout_screen.dart:3772:36 • no_leading_underscores_for_local_identifiers
+   info • The local variable '_heightController' starts with an underscore • lib/features/layout/layout_screen.dart:3773:36 • no_leading_underscores_for_local_identifiers
+   info • The local variable '_typeController' starts with an underscore • lib/features/layout/layout_screen.dart:3774:36 • no_leading_underscores_for_local_identifiers
+   info • The local variable '_plantKindController' starts with an underscore • lib/features/layout/layout_screen.dart:3775:36 • no_leading_underscores_for_local_identifiers
+   info • The local variable '_heightUnit' starts with an underscore • lib/features/layout/layout_screen.dart:3777:15 • no_leading_underscores_for_local_identifiers
+warning • The declaration 'initState' isn't referenced • lib/features/layout/layout_screen.dart:3780:8 • unused_element
+  error • The method 'initState' isn't defined in a superclass of '_ToolButton' • lib/features/layout/layout_screen.dart:3781:11 • undefined_super_member
+  error • Undefined name 'widget' • lib/features/layout/layout_screen.dart:3782:24 • undefined_identifier
+  error • Undefined name 'widget' • lib/features/layout/layout_screen.dart:3783:73 • undefined_identifier
+warning • The declaration 'dispose' isn't referenced • lib/features/layout/layout_screen.dart:3793:8 • unused_element
+  error • The method 'dispose' isn't defined in a superclass of '_ToolButton' • lib/features/layout/layout_screen.dart:3798:11 • undefined_super_member
+warning • The declaration 'build' isn't referenced • lib/features/layout/layout_screen.dart:3802:10 • unused_element
+  error • Undefined name 'widget' • lib/features/layout/layout_screen.dart:3819:17 • undefined_identifier
+  error • Local variable '_sheetField' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:3827:15 • referenced_before_declaration
+  error • Undefined name 'widget' • lib/features/layout/layout_screen.dart:3828:19 • undefined_identifier
+  error • Local variable '_sheetField' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:3833:30 • referenced_before_declaration
+  error • Local variable '_inputDecoration' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:3840:37 • referenced_before_declaration
+  error • The method 'setState' isn't defined for the type '_ToolButton' • lib/features/layout/layout_screen.dart:3848:29 • undefined_method
+  error • Undefined name 'widget' • lib/features/layout/layout_screen.dart:3858:19 • undefined_identifier
+  error • Local variable '_sheetField' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:3860:17 • referenced_before_declaration
+  error • Local variable '_sheetField' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:3865:30 • referenced_before_declaration
+  error • Local variable '_inputDecoration' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:3872:37 • referenced_before_declaration
+  error • The method 'setState' isn't defined for the type '_ToolButton' • lib/features/layout/layout_screen.dart:3879:29 • undefined_method
+  error • Undefined name 'widget' • lib/features/layout/layout_screen.dart:3889:19 • undefined_identifier
+  error • Local variable '_sheetField' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:3891:17 • referenced_before_declaration
+  error • Undefined name 'widget' • lib/features/layout/layout_screen.dart:3893:19 • undefined_identifier
+  error • Local variable '_sheetField' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:3895:17 • referenced_before_declaration
+  error • Undefined name 'widget' • lib/features/layout/layout_screen.dart:3897:19 • undefined_identifier
+  error • Local variable '_sheetField' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:3899:17 • referenced_before_declaration
+  error • Undefined name 'widget' • lib/features/layout/layout_screen.dart:3914:69 • undefined_identifier
+  error • Undefined name 'widget' • lib/features/layout/layout_screen.dart:3916:33 • undefined_identifier
+  error • Undefined name 'widget' • lib/features/layout/layout_screen.dart:3919:33 • undefined_identifier
+   info • The local variable '_sheetField' starts with an underscore • lib/features/layout/layout_screen.dart:3956:10 • no_leading_underscores_for_local_identifiers
+  error • Local variable '_inputDecoration' can't be referenced before it is declared • lib/features/layout/layout_screen.dart:3960:19 • referenced_before_declaration
+   info • The local variable '_inputDecoration' starts with an underscore • lib/features/layout/layout_screen.dart:3964:19 • no_leading_underscores_for_local_identifiers
+  error • Expected to find '}' • lib/features/layout/layout_screen.dart:3982:1 • expected_token
+warning • Unused import: 'features/layout/layout_screen.dart' • lib/main.dart:6:8 • unused_import
+  error • The method 'LayoutScreen' isn't defined for the type '_AppShellState' • lib/main.dart:178:11 • undefined_method
+  error • The values in a const list literal must be constants • lib/main.dart:178:11 • non_constant_list_element
+
+674 issues found. (ran in 1.0s)
